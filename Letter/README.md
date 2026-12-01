@@ -8,7 +8,7 @@ This room was about finding information using a damaged envelope, a handwritten 
 I tried to investigate the clues and find the person mentioned in the challenge.
 
 Task 1 - OSINT
-Step 1: Envelope Investigation
+Step 1: ![Envelope](../01-envelope.png)
 
 First, I checked the envelope.
 
@@ -21,7 +21,7 @@ An SNSM reference.
 
 I used these clues to investigate the location.
 
-Step 2: Newspaper Investigation
+Step 2: ![Newspaper](../02-newspaper.png)
 
 Next, I checked the old newspaper.
 
